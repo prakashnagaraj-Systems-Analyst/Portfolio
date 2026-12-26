@@ -2,12 +2,12 @@
 <portfolio>
   <name>Prakash Nagaraj</name>
   <headline>Lead Business Analyst / Implementation Analyst – US Healthcare Payer</headline>
-  <platform>TriZetto Facets</platform>
+  <platform>payer claims platform</platform>
   <location>Salem, Tamil Nadu, India · Open to relocation / flexible</location>
   <contact><email>prakash.nagaraj1@outlook.com</email><phone>+91 99948 79763</phone><linkedin>https://linkedin.com/in/prakash-nagaraj-5840b1301</linkedin></contact>
-  <summary>IT Business Analyst with 8+ years across the payer claims lifecycle on TriZetto Facets, leading a team of five junior business analysts. Discovery, elicitation, BRD creation and client sign-off, FRD sign-off in Confluence, Jira child cases, Agile delivery, SDLC and STLC, RTM traceability, SIT and UAT, defect triage and RCA, go-live, stabilisation and KPI monitoring.</summary>
+  <summary>IT Business Analyst with 8+ years across the payer claims lifecycle on the payer claims platform, leading a team of five junior business analysts. Discovery, elicitation, BRD creation and client sign-off, FRD sign-off in Confluence, Jira user stories with acceptance criteria, Agile delivery, SDLC and STLC, RTM traceability, SIT and UAT, defect triage and RCA, go-live, stabilisation and KPI monitoring.</summary>
   <featuredStory>20–30 provider subgroup implementations completed, stabilised and under KPI monitoring over 3+ years in a TPA environment at Access Healthcare.</featuredStory>
-  <aiAndAutomation>AI-assisted elicitation, BRD and FRD drafting and consistency checks, gap analysis, acceptance criteria and test scenario generation, defect and RCA analysis, SQL validation assistance, KPI insight summaries, meeting notes to Jira child cases; RPA workflow requirements, OCR ICR IDP intake automation and EDI Translator mapping.</aiAndAutomation>
+  <aiAndAutomation>AI-assisted elicitation, BRD and FRD drafting and consistency checks, gap analysis, acceptance criteria and test scenario generation, defect and RCA analysis, SQL validation assistance, KPI insight summaries, meeting notes to Jira user stories with acceptance criteria; RPA workflow requirements, OCR ICR IDP intake automation and EDI Translator mapping.</aiAndAutomation>
   <experience>
     <role company="Access Healthcare" title="Lead Business Analyst, Payer Claims Implementation" dates="Nov 2022 – Present" />
     <role company="Cognizant" title="Senior Business Analyst, Payer Claims Functional Analyst" dates="Nov 2021 – Nov 2022" />
@@ -15,7 +15,7 @@
     <role company="Capgemini" title="Claims Adjudicator, US Healthcare Claims Adjudication" dates="Sep 2018 – Apr 2021" />
   </experience>
   <dashboards>Implementation and requirements delivery; SIT UAT and defect analysis; RTM and data validation; post go-live KPI monitoring. Illustrative synthetic data.</dashboards>
-  <projects>Facets payer claims implementation; RTM and Jira child case framework; SIT UAT defect analysis and RCA; Power BI KPI dashboarding; automation RPA and IDP requirements.</projects>
-  <tools>TriZetto Facets, Jira, Confluence, Microsoft Visio, Excel, SQL MySQL, Power BI, OCR ICR IDP, EDI Translator, RPA, GenAI-assisted analysis</tools>
+  <projects>Payer Claims Implementation; RTM and Jira user story framework; SIT UAT defect analysis and RCA; Power BI KPI dashboarding; automation RPA and IDP requirements.</projects>
+  <tools>TriZetto Facets, IMPACT, Xcelys, Jira, Confluence, Microsoft Visio, Excel, SQL MySQL, Power BI, OCR ICR IDP, EDI Translator, RPA, GenAI-assisted analysis</tools>
   <education>MBA Bharathiar University; BBA Periyar University 2018</education>
 </portfolio>
