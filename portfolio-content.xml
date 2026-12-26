@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <portfolio>
   <name>Prakash Nagaraj</name>
-  <headline>Lead Business Analyst / Implementation Analyst – US Healthcare Payer</headline>
+  <headline>Healthcare Business / Implementation Analyst</headline>
   <platform>payer claims platform</platform>
-  <location>Salem, Tamil Nadu, India · Open to relocation / flexible</location>
+
   <contact><email>prakash.nagaraj1@outlook.com</email><phone>+91 99948 79763</phone><linkedin>https://linkedin.com/in/prakash-nagaraj-5840b1301</linkedin></contact>
   <summary>IT Business Analyst with 8+ years across the payer claims lifecycle on the payer claims platform, leading a team of five junior business analysts. Discovery, elicitation, BRD creation and client sign-off, FRD sign-off in Confluence, Jira user stories with acceptance criteria, Agile delivery, SDLC and STLC, RTM traceability, SIT and UAT, defect triage and RCA, go-live, stabilisation and KPI monitoring.</summary>
   <featuredStory>20–30 provider subgroup implementations completed, stabilised and under KPI monitoring over 3+ years in a TPA environment at Access Healthcare.</featuredStory>
@@ -17,5 +17,5 @@
   <dashboards>Implementation and requirements delivery; SIT UAT and defect analysis; RTM and data validation; post go-live KPI monitoring. Illustrative synthetic data.</dashboards>
   <projects>Payer Claims Implementation; RTM and Jira user story framework; SIT UAT defect analysis and RCA; Power BI KPI dashboarding; automation RPA and IDP requirements.</projects>
   <tools>TriZetto Facets, IMPACT, Xcelys, Jira, Confluence, Microsoft Visio, Excel, SQL MySQL, Power BI, OCR ICR IDP, EDI Translator, RPA, GenAI-assisted analysis</tools>
-  <education>MBA Bharathiar University; BBA Periyar University 2018</education>
+  <education>Master of Business Administration, Bharathiar University, Specialisation in Business Administration; Bachelor of Business Administration, Periyar University, 2018</education>
 </portfolio>
